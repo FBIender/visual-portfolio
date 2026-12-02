@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="视觉设计作品集。主图、详情、海报与展示图汇集在同一页，按色调和画幅排列。">
+  <meta name="theme-color" content="#f5f3ef">
+  <title>视觉设计作品集 · 2026</title>
+  <link rel="stylesheet" href="./wall.css?v=11">
+  <script src="./catalog.js" defer></script>
+  <script src="./gallery-order.js?v=11" defer></script>
+  <script src="./wall.js?v=11" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#wall">跳到作品</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="视觉作品集首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">视觉作品集</span>
+      </a>
+      <nav class="site-nav" aria-label="按作品类型跳转">
+        <a href="#main" data-gallery-link="main">主图</a>
+        <a href="#details" data-gallery-link="details">详情</a>
+        <a href="#posters" data-gallery-link="posters">海报</a>
+        <a href="#showcase" data-gallery-link="showcase">展示图</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wall-page" id="wall" tabindex="-1" aria-describedby="wall-guide">
+    <header class="wall-intro">
+      <h1 class="sr-only">视觉设计作品集</h1>
+      <p id="wall-guide">点图放大，再点收起</p>
+    </header>
+
+    <section class="wall-section" id="main" data-gallery-category="main" aria-labelledby="main-title">
+      <header class="wall-section-header">
+        <h2 id="main-title">主图</h2>
+        <span class="wall-section-count" data-gallery-count></span>
+      </header>
+      <div class="wall-grid" data-gallery-grid></div>
+    </section>
+
+    <section class="wall-section" id="details" data-gallery-category="details" aria-labelledby="details-title">
+      <header class="wall-section-header">
+        <h2 id="details-title">详情</h2>
+        <span class="wall-section-count" data-gallery-count></span>
+      </header>
+      <div class="wall-grid" data-gallery-grid></div>
+    </section>
+
+    <section class="wall-section" id="posters" data-gallery-category="posters" aria-labelledby="posters-title">
+      <header class="wall-section-header">
+        <h2 id="posters-title">海报</h2>
+        <span class="wall-section-count" data-gallery-count></span>
+      </header>
+      <div class="wall-grid" data-gallery-grid></div>
+    </section>
+
+    <section class="wall-section" id="showcase" data-gallery-category="showcase" aria-labelledby="showcase-title">
+      <header class="wall-section-header">
+        <h2 id="showcase-title">展示图</h2>
+        <span class="wall-section-count" data-gallery-count></span>
+      </header>
+      <div class="wall-grid" data-gallery-grid></div>
+    </section>
+
+    <noscript><p>请启用 JavaScript 浏览图集。</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <span>视觉作品集 · 2026</span>
+    <a href="#top">返回顶部</a>
+  </footer>
+</body>
+</html>
